@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOONTURT ($MTRT) | Slow Steps, Big Dreams!</title>
+  <style>
+    :root {
+      --bg: #0b111e;
+      --card: #131c31;
+      --gold: #f5b942;
+      --green: #38d376;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(245, 185, 66, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #16223c 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 36px 16px 28px;
+    }
+
+    .logo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--gold);
+      box-shadow: 0 0 28px rgba(245, 185, 66, 0.3);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+      color: var(--gold);
+    }
+
+    .ticker {
+      display: inline-block;
+      background: rgba(56, 211, 118, 0.15);
+      color: var(--green);
+      border: 1px solid rgba(56, 211, 118, 0.35);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-top: 8px;
+    }
+
+    .tagline {
+      font-size: 1.15rem;
+      color: #e2e8f0;
+      margin-top: 12px;
+      font-style: italic;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #e0961f);
+      color: #0b111e;
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .stat {
+      background: rgba(11, 17, 30, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .stat-value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 4px;
+    }
+
+    .contract-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #0b111e;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      word-break: break-all;
+      font-family: monospace;
+      font-size: 0.88rem;
+      color: var(--green);
+    }
+
+    .copy-btn {
+      background: var(--gold);
+      color: #0b111e;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding: 24px 10px 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="logo.png" alt="MOONTURT Logo" class="logo" />
+      <h1>MOONTURT</h1>
+      <div class="ticker">$MTRT • Solana</div>
+      <p class="tagline">"Slow Steps, Big Dreams!"</p>
+
+      <div class="buttons">
+        <a href="YOUR_METEORA_POOL_LINK" target="_blank" class="btn btn-primary">Trade on Meteora</a>
+        <a href="YOUR_DEXSCREENER_LINK" target="_blank" class="btn btn-secondary">DEXScreener Chart</a>
+        <a href="YOUR_TELEGRAM_LINK" target="_blank" class="btn btn-secondary">Join Telegram</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>The Story</h2>
+      <p>
+        In a market full of rushed hype and noise, MOONTURT ($MTRT) takes a calmer path.
+        Built around patience, transparency, and steady community growth—one slow step at a time toward bigger milestones.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Token & Transparency</h2>
+      <div class="grid">
+        <div class="stat">
+          <div class="stat-label">Network</div>
+          <div class="stat-value">Solana (SPL)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Total Supply</div>
+          <div class="stat-value">1,000,000,000 MTRT</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Mint Authority</div>
+          <div class="stat-value" style="color: #38d376;">Revoked ✓</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Freeze Authority</div>
+          <div class="stat-value" style="color: #38d376;">Revoked ✓</div>
+        </div>
+      </div>
+
+      <div class="contract-box">
+        <span id="ca">MINT_ADDRESS_COMING_SOON</span>
+        <button class="copy-btn" onclick="copyCA()">Copy</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Disclaimer: $MTRT is a community-driven theme token on Solana created for entertainment and community engagement. It does not guarantee financial returns and is not financial advice. Always do your own research.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function copyCA() {
+      const text = document.getElementById("ca").innerText;
+      navigator.clipboard.writeText(text);
+      const btn = document.querySelector(".copy-btn");
+      btn.innerText = "Copied!";
+      setTimeout(() => (btn.innerText = "Copy"), 1800);
+    }
+  </script>
+</body>
+</html>
